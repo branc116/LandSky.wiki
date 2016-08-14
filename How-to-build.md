@@ -14,5 +14,5 @@
  * `>xbuild /src/LandSky.sln` You are forced to build with Mono... I think
  * Binary is located in `/src/core/bin/Debug/LandSky.exe`
 
-*OSX
+* OSX
  * Don't know, maybe same as Linux, I don't have Mac so I can't test it :(
